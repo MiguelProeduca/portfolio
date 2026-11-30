@@ -78,13 +78,56 @@ The team chose the simplest option: more familiar to students, closer to the bra
 
 ## The final design
 
-Content leads, and AI appears when the student asks for it.
+The content leads and the AI shows up when the student asks for it.
 
-- **A centred reading column.** The topic fills the screen, with no fixed panels around it.
+<figure>
+  <img src="/work/ai/home.webp" alt="Course home with progress, study tools and syllabus" loading="lazy" />
+  <figcaption>Fig. 04 · Course home: progress, tools and syllabus</figcaption>
+</figure>
+
+- **A course home** with the syllabus, progress and the study tools available.
+- **A centred reading column.** The topic fills the screen with no fixed panels around it; a quiet index on the right shows where the student is.
+
+<figure>
+  <img src="/work/ai/reading.webp" alt="A topic open in the viewer, centred reading column with tools in the header" loading="lazy" />
+  <figcaption>Fig. 05 · Reading, with nothing around it</figcaption>
+</figure>
+
 - **Tools in the topic header.** Podcast, summary and concept map open as layers over the content.
-- **Actions on selected text.** Highlight a passage to take a note or ask the AI. Notes stay marked in the text; questions open the assistant with the passage already quoted.
-- **An optional assistant panel**, opened on demand.
-- **Practice in a dropdown**, and a course home with syllabus, progress and the student's notes.
+
+<figure>
+  <img src="/work/ai/podcast.webp" alt="Topic podcast open as a layer over the content" loading="lazy" />
+  <figcaption>Fig. 06 · The podcast, a layer over the topic</figcaption>
+</figure>
+
+- **Actions on selected text.** Highlighting a passage lets the student ask for an example, take notes or ask the AI. Notes stay marked in the text; questions open the assistant with the passage already quoted.
+
+<figure>
+  <img src="/work/ai/text-action.webp" alt="Selected passage with the See example action" loading="lazy" />
+  <figcaption>Fig. 07 · Actions on selected text</figcaption>
+</figure>
+<figure>
+  <img src="/work/ai/assistant.webp" alt="Prodi assistant open on the right with the passage quoted" loading="lazy" />
+  <figcaption>Fig. 08 · The assistant, with the passage already quoted</figcaption>
+</figure>
+<figure>
+  <img src="/work/ai/notes.webp" alt="A note on a passage of the topic" loading="lazy" />
+  <figcaption>Fig. 09 · Notes on the text</figcaption>
+</figure>
+
+- **Practice in a dropdown:** quiz questions, mini case studies, true or false and flashcards.
+
+<figure>
+  <img src="/work/ai/practice.webp" alt="Practice menu with quiz, mini cases, true or false and flashcards" loading="lazy" />
+  <figcaption>Fig. 10 · Practice, one click away</figcaption>
+</figure>
+
+- **On mobile**, the same logic: the header holds the tools and highlighting starts with a long press on the text.
+
+<figure>
+  <img src="/work/ai/mobile.webp" alt="Three viewer screens on mobile: topic, highlighting and chat" loading="lazy" />
+  <figcaption>Fig. 11 · The viewer on mobile</figcaption>
+</figure>
 
 ## Result
 

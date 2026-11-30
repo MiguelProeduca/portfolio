@@ -80,11 +80,54 @@ El equipo eligió la opción más simple: más reconocible para el alumno, más 
 
 El contenido es el protagonista y la IA aparece cuando el alumno la pide.
 
-- **Una columna de lectura centrada.** El tema ocupa la pantalla, sin paneles fijos alrededor.
+<figure>
+  <img src="/work/ai/home.webp" alt="Home de la asignatura con el progreso, las herramientas de estudio y el temario" loading="lazy" />
+  <figcaption>Fig. 04 · La home de la asignatura: progreso, herramientas y temario</figcaption>
+</figure>
+
+- **Una home de asignatura** con el temario, el progreso y las herramientas de estudio disponibles.
+- **Una columna de lectura centrada.** El tema ocupa la pantalla, sin paneles fijos alrededor. Un índice discreto a la derecha marca dónde está el alumno.
+
+<figure>
+  <img src="/work/ai/reading.webp" alt="Tema abierto en el visor, con la columna de lectura centrada y las herramientas en la cabecera" loading="lazy" />
+  <figcaption>Fig. 05 · La lectura, sin paneles alrededor</figcaption>
+</figure>
+
 - **Herramientas en la cabecera del tema.** Podcast, resumen y mapa conceptual se abren como capas sobre el contenido.
-- **Acciones sobre el texto seleccionado.** Al subrayar un fragmento, el alumno puede tomar apuntes o preguntar a la IA. Las notas quedan marcadas en el texto; las preguntas abren el asistente con el fragmento ya citado.
-- **Un panel de asistente opcional**, que se abre a demanda.
-- **La práctica en un desplegable**, y una home de asignatura con el temario, el progreso y los apuntes del alumno.
+
+<figure>
+  <img src="/work/ai/podcast.webp" alt="Podcast del tema abierto como capa sobre el contenido" loading="lazy" />
+  <figcaption>Fig. 06 · El podcast, una capa sobre el tema</figcaption>
+</figure>
+
+- **Acciones sobre el texto seleccionado.** Al subrayar un fragmento, el alumno puede pedir un ejemplo, tomar apuntes o preguntar a la IA. Las notas quedan marcadas en el texto; las preguntas abren el asistente con el fragmento ya citado.
+
+<figure>
+  <img src="/work/ai/text-action.webp" alt="Fragmento seleccionado con la acción Ver ejemplo" loading="lazy" />
+  <figcaption>Fig. 07 · Acciones sobre el texto seleccionado</figcaption>
+</figure>
+<figure>
+  <img src="/work/ai/assistant.webp" alt="Asistente Prodi abierto a la derecha con el fragmento citado en el mensaje" loading="lazy" />
+  <figcaption>Fig. 08 · El asistente, con el fragmento ya citado</figcaption>
+</figure>
+<figure>
+  <img src="/work/ai/notes.webp" alt="Anotación sobre un fragmento del tema" loading="lazy" />
+  <figcaption>Fig. 09 · Apuntes sobre el texto</figcaption>
+</figure>
+
+- **La práctica en un desplegable:** preguntas test, mini casos prácticos, verdadero o falso y flashcards.
+
+<figure>
+  <img src="/work/ai/practice.webp" alt="Menú Practica con preguntas test, mini casos, verdadero o falso y flashcards" loading="lazy" />
+  <figcaption>Fig. 10 · La práctica, a un clic</figcaption>
+</figure>
+
+- **En móvil**, la misma lógica: la cabecera reúne las herramientas y el destacado se activa manteniendo pulsado el texto.
+
+<figure>
+  <img src="/work/ai/mobile.webp" alt="Tres pantallas del visor en móvil: tema, destacado y chat" loading="lazy" />
+  <figcaption>Fig. 11 · El visor en móvil</figcaption>
+</figure>
 
 ## Resultado
 
