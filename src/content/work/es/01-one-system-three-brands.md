@@ -71,4 +71,7 @@ Para el mantenimiento a escala (auditar tokens, renombrar variables, documentar 
 
 Da servicio a la app de estudiantes, a las herramientas de IA y al back office interno. Donde había varias versiones de una pieza ahora hay una.
 
+- **105 componentes** y **313 variantes** en una sola librería.
+- **3 marcas**, cada una con tema claro y oscuro.
+
 Lo siguiente es la fusión de Prodi dentro de Estudiantes: como comparten estructura, y los componentes de IA ya existen en el modo Estudiantes, será prácticamente un cambio de modo. Y después, llevar el sistema a código, para lo que la arquitectura de tokens ya está preparada.

@@ -71,4 +71,7 @@ For maintenance at scale (auditing tokens, renaming variables, documenting compo
 
 It serves the student app, the AI tools and the internal back office. Where there were several versions of a piece, there is now one.
 
+- **105 components** and **313 variants** in a single library.
+- **3 brands**, each with a light and a dark theme.
+
 Next is merging Prodi into Estudiantes: since they share a structure, and the AI components already exist in the Estudiantes mode, it's close to a mode switch. After that, taking the system to code, which the token architecture is already set up for.
